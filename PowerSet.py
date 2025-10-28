@@ -4,7 +4,7 @@ def printpowerSet(set,set_size):
     input=0
     for outer in range(0,power_set_size):
         for inner in range(0,set_size):
-            if((outer&(l<<inner)).0):
+            if((outer&(l<<inner))>0):
                 print(set[inner],end='')
         print()
 size=int(input("Enter array size:"))
